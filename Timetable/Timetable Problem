@@ -1,0 +1,102 @@
+Class Timetable Web Page Using HTML Table Elements
+
+Problem Statement
+Educational institutions, coaching centers, and training programs require a well-structured timetable to organize and display class schedules clearly. The task is to create a timetable layout using only HTML, focusing on proper table structure and readability without relying on CSS or styling frameworks.
+
+Tech Stack (Concepts Only)
+Technology	Concepts Used	Purpose
+HTML5	<table>, <tr>, <th>, <td>, <caption>	To create the visual structure of the timetable
+HTML Table Attributes	border, cellpadding, cellspacing, rowspan, colspan	To adjust spacing and combine table cells for a clean layout
+Semantic Markup	Using <th> for headings and <caption> for table labeling	To improve clarity and accessibility
+Expected Outcome
+A well-structured timetable displayed on a webpage using only HTML.
+
+Correct use of table rows, columns, headings, and merged cells (where required).
+
+Clear visual separation of sessions, days, and subjects using HTML table attributes.
+
+Additional Notes
+You must not use CSS — rely only on HTML table attributes for format and spacing.
+
+Ensure headings are in <th> instead of <td> to maintain structure.
+
+Keep the code clean and properly indented for readability.
+
+A caption at the top of the table improves presentation and understanding.
+
+How this is marked
+Document Structure – HTML5 skeleton
+
+<!DOCTYPE html>, <html lang="...">, <head>, <body>, <meta charset="UTF-8"> all present and correctly ordered.
+
+3
+Document Structure – Title & metadata
+
+Descriptive <title> (e.g., "Class Timetable") and a visible page heading describing the timetable.
+
+2
+Table Structure – Core table elements
+
+Uses <table>, <tr>, <th>, <td> correctly; no layout via <br>/spaces instead of cells.
+
+4
+Table Structure – Caption
+
+<caption> identifies the class/semester (e.g., "B.Tech – Semester II Timetable").
+
+2
+Table Structure – Column headers (time slots)
+
+First row uses <th> for every time slot with clear time ranges (e.g., 9:00 – 10:00).
+
+4
+Table Structure – Row headers (days)
+
+Each day (Monday–Friday) is a <th> at the start of its row, not a <td>.
+
+4
+Cell Merging – `rowspan` usage
+
+At least one cell spans multiple rows correctly (e.g., lunch break spanning all 5 days); following rows omit that cell accordingly.
+
+5
+Cell Merging – `colspan` usage
+
+At least one cell spans multiple columns correctly (e.g., a 3-period Workshop/Lab).
+
+5
+Cell Merging – Grid integrity
+
+After accounting for every rowspan/colspan, every row resolves to the same column count — no missing, extra or shifted cells.
+
+4
+Content – Complete week
+
+Covers at least 5 days and 6+ time slots with realistic subjects; no empty or placeholder cells.
+
+4
+Content – Realistic variety
+
+Includes a break plus non-lecture slots (Lab, Library, Workshop, Sports) and a sensible subject distribution.
+
+4
+Accessibility – Header association
+
+scope="col" / scope="row" on headers and/or <thead>/<tbody> grouping so screen readers can map cells to day + time.
+
+3
+Accessibility – Readable merged-cell text
+
+Merged cells contain readable text. Splitting a word letter-by-letter with <br> (e.g., L<br>U<br>N…) is read as separate letters — award full marks only if the text stays readable or an aria-label is provided.
+
+2
+Code Quality – Valid, readable markup
+
+Tags properly nested and closed, no duplicate ids, consistent indentation, helpful section comments.
+
+2
+Code Quality – Consistent presentation attributes
+
+If border, cellpadding, cellspacing, align are used, they are applied consistently; no CSS or JavaScript.
+
+2
