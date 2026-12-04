@@ -1,0 +1,132 @@
+Restaurant Menu Using HTML
+Problem Statement
+Restaurants and cafés need attractive menus that not only list dishes but also engage customers visually. The goal of this project is to create a visually appealing restaurant menu using only HTML, organized by food categories, with dish images and an optional restaurant introduction video.
+
+Tech Stack (Concepts Only)
+Technology Concepts Used	Purpose
+HTML5	To create and structure the menu
+Semantic Elements (<header>, <main>, <section>, <footer>)	To organize menu content logically
+Tables (<table>, <tr>, <td>, <th>)	To align dishes, descriptions, and prices neatly
+Images (<img>)	To visually represent dishes
+Video (<video>)	To display a restaurant introduction or ambience
+Text Tags (<h1>, <h2>, <p>, <strong>, <em>)	For clear and readable content presentation
+Links (<a>)	To add restaurant website or reservation links
+Expected Outcome
+A restaurant menu webpage that looks appealing using HTML only.
+
+Categories: Starters, Main Course, Desserts, and Beverages.
+
+Each section includes:
+
+A category image.
+
+Dish details with name, description, price, and an image.
+
+A short introductory video embedded at the top.
+
+A footer with restaurant contact info and website link.
+
+Additional Notes
+CSS is not allowed — rely on HTML attributes like align, width, and cellpadding for layout.
+
+Include realistic dish images (sourced from free-to-use image links).
+
+Ensure all images include alt text for accessibility.
+
+Keep HTML indentation and comments clear.
+
+How this is marked
+Document Structure – HTML5 skeleton
+
+<!DOCTYPE html>, <html lang="...">, <head>, <body>, <meta charset="UTF-8"> all present and correctly ordered.
+
+1
+Document Structure – Title & metadata
+
+Restaurant name in <title>; <meta name="viewport"> present.
+
+1
+Page Structure – Header
+
+<header> with restaurant name (<h1>) and tagline.
+
+2
+Page Structure – Course sections
+
+Each course is its own <section> with an <h2>; sections wrapped in <main>.
+
+4
+Page Structure – Footer
+
+<footer> with address and phone number.
+
+2
+Menu Tables – One table per course
+
+Separate <table> for each course.
+
+3
+Menu Tables – Header row
+
+<th> cells for Dish, Description, Image, Price — ideally inside <thead>.
+
+3
+Menu Tables – Row completeness
+
+Every row has all 4 cells in the same order; no blank cells.
+
+3
+Menu Tables – Caption / grouping
+
+<caption> and/or <thead>/<tbody> used.
+
+2
+Menu Tables – Price clarity
+
+Currency stated (e.g., "Price (₹)") and prices aligned consistently.
+
+2
+Images – Dish images
+
+Each dish row has an image; each course has a feature image.
+
+3
+Images – Alt text
+
+alt text specific to the dish (not generic "food").
+
+3
+Images – Sizing & loading
+
+Consistent width; image URLs load (no broken images).
+
+2
+Video – Video element
+
+<video> with controls.
+
+3
+Video – Correct source type
+
+<source> type matches the actual file (an .mp4 must be video/mp4, not video/webm).
+
+2
+Video – Poster & fallback
+
+poster attribute set and fallback text inside <video>.
+
+2
+Content – Menu coverage
+
+At least 3 courses and 2+ dishes per course, each with description and price.
+
+6
+Content – Attribution & entities
+
+Media credited; emoji/entities render correctly.
+
+2
+Code Quality – Valid, readable markup
+
+Tags properly nested and closed, no duplicate ids, consistent indentation, helpful section comments. No excessive
+<br><br> used for spacing.

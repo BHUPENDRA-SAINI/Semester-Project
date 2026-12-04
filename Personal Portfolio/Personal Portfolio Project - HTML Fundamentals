@@ -1,0 +1,118 @@
+Personal Portfolio Project - HTML Fundamentals
+1. Problem Statement
+Create a comprehensive personal portfolio website using only HTML (no CSS or JavaScript) that demonstrates fundamental HTML concepts and best practices. The portfolio should showcase a software engineer's profile, projects, skills, and contact information in a semantically correct and accessible manner.
+
+2. Tech Stack
+Category	HTML Concepts
+Document Structure	DOCTYPE, <html>, <head>, <body>, Meta tags, <title>
+Semantic Elements	<header>, <nav>, <main>, <section>, <article>, <aside>, <footer>
+Text Formatting	<h1>-<h6>, <p>, <strong>, <em>, <small>, <mark>, <cite>, <abbr>, <time>
+Lists	<ul>, <ol>, <dl>, <dt>, <dd>, Nested lists
+Links	<a> with href, anchor links, target, rel attributes, mailto:
+Code & Quotes	<pre>, <code>, <blockquote>
+Tables	<table>, <caption>, <thead>, <tbody>, <tfoot>, <tr>, <th>, <td>, colspan
+Forms	<form>, <label>, <input>, <select>, <textarea>, <button>, <fieldset>, <legend>
+Interactive	<details>, <summary>
+Other	<address>, <hr>
+Total Concepts Covered: 30+
+
+3. Expected Outcomes
+Master HTML5 document structure, semantic elements, and proper heading hierarchy
+Implement accessible forms with various input types, labels, and validation attributes
+Create well-structured tables and all three list types (ordered, unordered, definition)
+Apply SEO best practices using meta tags and semantic markup
+Understand and implement web accessibility standards with proper element associations
+Develop clean, maintainable HTML code following industry best practices
+4. Additional Notes
+Content Reference: Portfolio based on Linus Torvalds (Linux creator) for technical relevance
+No Styling: Pure HTML only; focuses on structure and semantics, not presentation
+Educational Focus: Designed for a 20-minute course demonstration with maximum HTML concept coverage
+How this is marked
+Document Structure – HTML5 skeleton
+
+<!DOCTYPE html>, <html lang="...">, <head>, <body>, <meta charset="UTF-8"> all present and correctly ordered.
+
+2
+Document Structure – Title & metadata
+
+<title> plus <meta> description, keywords, author and viewport.
+
+3
+Semantic Layout – HTML5 landmarks
+
+<header>, <nav>, <main>, <section>, <article>, <aside>, <footer> each used for its correct purpose.
+
+5
+Semantic Layout – Navigation
+
+Nav links to About, Projects, Timeline, Skills, Contact — every #id resolves.
+
+3
+Content – Required sections
+
+About, Major Projects, Career Timeline, Technical Skills and Contact all present with real content.
+
+3
+Text Formatting – Heading hierarchy
+
+Logical <h1>→<h6> order, single <h1>, no skipped levels.
+
+2
+Text Formatting – Inline semantics
+
+<strong>, <em>, <small>, <mark>, <cite>, <abbr title>, <time datetime> used meaningfully.
+
+3
+Lists – All list types
+
+<ul>, <ol>, <dl>/<dt>/<dd> and at least one nested list.
+
+5
+Links – Link variety
+
+In-page anchors, external links with target="_blank" + rel="noopener noreferrer", and a mailto: link.
+
+4
+Code & Quotes – Code block
+
+<pre><code> snippet with escaped characters (&lt;, &gt;).
+
+2
+Code & Quotes – Blockquote
+
+<blockquote> with cite attribute or <cite> attribution.
+
+1
+Table – Complete table
+
+<caption>, <thead>, <tbody>, <tfoot>, <th scope> and at least one colspan.
+
+5
+Form – Structure
+
+<form action method> with <fieldset>/<legend>.
+
+2
+Form – Labels
+
+Every control has an associated <label>.
+
+2
+Form – Control variety
+
+Multiple input types, <select>, <textarea>, <button>.
+
+2
+Form – Validation
+
+required, type="email", maxlength/minlength or pattern where sensible.
+
+1
+Interactive & Other – Details & address
+
+<details>/<summary> used; <address> for contact info; <hr> separators.
+
+3
+Code Quality – Valid, readable markup
+
+Tags properly nested and closed, no duplicate ids, consistent indentation, helpful section comments. No CSS or JavaScript.
